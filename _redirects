@@ -1,0 +1,30 @@
+# Lake Okanagan Homes (www.lakeokanaganrealty.com)
+# Static Host Redirect Rules (Netlify / Cloudflare Pages)
+# Maps legacy realty paths and shorthand lake URLs cleanly via 301 redirects.
+
+# Legacy realty listing & brokerage paths -> Lake Okanagan / Home
+/listings                /lake-okanagan.html    301
+/listings/*              /lake-okanagan.html    301
+/properties              /lake-okanagan.html    301
+/properties/*            /lake-okanagan.html    301
+/featured-listings       /lake-okanagan.html    301
+/waterfront              /                      301
+/kelowna                 /lake-okanagan.html    301
+/west-kelowna            /lake-okanagan.html    301
+/about                   /                      301
+/about-us                /                      301
+/contact-us              /contact.html          301
+/contact                 /contact.html          301
+
+# Shorthand & alternate lake name slugs
+/okanagan-lake           /lake-okanagan.html    301
+/lake-okanagan           /lake-okanagan.html    301
+/kalamalka               /kalamalka-lake.html   301
+/kalamalka-lake          /kalamalka-lake.html   301
+/wood-lake               /woods-lake.html       301
+/wood-lake.html          /woods-lake.html       301
+/woods-lake              /woods-lake.html       301
+/mabel                   /mabel-lake.html       301
+/mabel-lake              /mabel-lake.html       301
+/dee                     /dee-lake.html         301
+/dee-lake                /dee-lake.html         301

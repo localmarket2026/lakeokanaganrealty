@@ -1,0 +1,45 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/listings", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/listings/:path*", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/properties", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/properties/:path*", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/featured-listings", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/waterfront", "destination": "/", "permanent": true },
+    { "source": "/kelowna", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/west-kelowna", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/about", "destination": "/", "permanent": true },
+    { "source": "/about-us", "destination": "/", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact.html", "permanent": true },
+    { "source": "/contact", "destination": "/contact.html", "permanent": true },
+    { "source": "/okanagan-lake", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/lake-okanagan", "destination": "/lake-okanagan.html", "permanent": true },
+    { "source": "/kalamalka", "destination": "/kalamalka-lake.html", "permanent": true },
+    { "source": "/kalamalka-lake", "destination": "/kalamalka-lake.html", "permanent": true },
+    { "source": "/wood-lake", "destination": "/woods-lake.html", "permanent": true },
+    { "source": "/wood-lake.html", "destination": "/woods-lake.html", "permanent": true },
+    { "source": "/woods-lake", "destination": "/woods-lake.html", "permanent": true },
+    { "source": "/mabel", "destination": "/mabel-lake.html", "permanent": true },
+    { "source": "/mabel-lake", "destination": "/mabel-lake.html", "permanent": true },
+    { "source": "/dee", "destination": "/dee-lake.html", "permanent": true },
+    { "source": "/dee-lake", "destination": "/dee-lake.html", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}
