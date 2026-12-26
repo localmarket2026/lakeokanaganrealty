@@ -1,6 +1,13 @@
 # Lake Okanagan Homes (www.lakeokanaganrealty.com)
 # Static Host Redirect Rules (Netlify / Cloudflare Pages)
-# Maps legacy realty paths and shorthand lake URLs cleanly via 301 redirects.
+# Maps high-DR legacy Ubertor (.ubr) profiles, realty paths, and shorthand lake URLs via 301 redirects.
+
+# High-DR legacy Ubertor (.ubr) realtor profile URLs -> Lake Okanagan Guide
+/AlexandraAxsen.ubr      /lake-okanagan.html    301
+/alexandraaxsen.ubr      /lake-okanagan.html    301
+/AmandaTak.ubr           /lake-okanagan.html    301
+/amandatak.ubr           /lake-okanagan.html    301
+/*.ubr                   /lake-okanagan.html    301
 
 # Legacy realty listing & brokerage paths -> Lake Okanagan / Home
 /listings                /lake-okanagan.html    301
