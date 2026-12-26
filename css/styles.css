@@ -280,6 +280,20 @@ p:last-child {
   gap: 0.7rem;
 }
 
+.inline-link {
+  color: var(--accent-water);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: hsla(187, 54%, 25%, 0.38);
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+}
+
+.inline-link:hover {
+  color: var(--accent-water-hover);
+  text-decoration-color: var(--accent-water-hover);
+}
+
 /* ==========================================================================
    Header & Navigation
    ========================================================================== */
